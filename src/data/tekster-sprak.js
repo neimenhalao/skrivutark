@@ -1322,6 +1322,33 @@ export default {
     ],
   },
 
+  '/engelske-gloser/vinter/': {
+    tittel: 'Engelske gloser vinter og nytt år – med fasit',
+    beskrivelse: 'Engelske gloser om vinter og nytt år: snow, snowman, scarf og January, og icicle, fireworks og avalanche for de eldste. Satt til 4. trinn. Med fasit.',
+    h1: 'Engelske gloser: vinter og nytt år',
+    ingress: 'Engelske ord om snø, kulde og det nye året, til januar og vinterukene. Arket er satt til 4. trinn, og eleven oversetter fra norsk til engelsk.',
+    avsnitt: [
+      {
+        h: 'Ordene på hvert trinn',
+        p: [
+          'På 1.–4. trinn: winter, snow, ice, snowman, snowball, ski, cold, mountain, scarf, boot, penguin, year, January, February og December. På 5. og 6. trinn kommer blant annet skate, glove, mitten, icicle, sledge, snowflake, midnight og fireworks. På 7. trinn også avalanche, glacier, snowplough, thermometer og resolution.',
+        ],
+      },
+      {
+        h: 'Første uke etter jul',
+        p: [
+          'Begynn gjerne med ordene for januar, februar og året. Minn elevene på at måneder skrives med stor forbokstav på engelsk, men med liten på norsk. På 7. trinn kan elevene skrive sitt eget nyttårsforsett: «My New Year’s resolution is to read more books.»',
+        ],
+      },
+      {
+        h: 'Britisk og amerikansk',
+        p: [
+          'Arket bruker britisk skrivemåte. Fasiten viser også amerikanske ord der de er vanlige, som sled for sledge og snowplow for snowplough. La elevene finne forskjellene, og avtal hvilken variant klassen skal bruke.',
+        ],
+      },
+    ],
+  },
+
   '/engelsk-ordleting/': {
     tittel: 'Engelsk ordleting – finn de engelske ordene',
     beskrivelse: 'Engelsk ordleting for barn: de norske ordene står under rutenettet, og eleven finner de engelske. Velg tema og trinn. Gratis ark med fasit.',
@@ -1384,7 +1411,7 @@ export default {
   },
   '/vinteroppgaver/': {
     tittel: 'Vinteroppgaver for barneskolen – ordleting og kryssord med fasit',
-    beskrivelse: 'Gratis vinteroppgaver for 1.–7. trinn: ordleting og kryssord om vinter og engelske gloser om klær og vær. Med fasit, klare til utskrift på A4.',
+    beskrivelse: 'Gratis vinteroppgaver for 1.–7. trinn: ordleting og kryssord om vinter, og engelske gloser om vinter og nytt år. Med fasit, klare til utskrift på A4.',
     h1: 'Vinteroppgaver for 1.–7. trinn',
     ingress: 'Ark om snø, kulde og vinterklær til januar og februar. Velg trinn i tabellen, så åpnes arket ferdig innstilt.',
     avsnitt: [
@@ -1395,9 +1422,9 @@ export default {
         ],
       },
       {
-        h: 'Engelsk: klær og vær',
+        h: 'Engelsk: vinter, klær og vær',
         p: [
-          'Engelskarkene øver på ord elevene trenger når det er kaldt ute: scarf, mitten, boot, snow, ice og cold. Klærne passer fra 3. trinn, og været med årstidene fra 4. trinn. Du kan bytte oppgavetype på arket, for eksempel fra oversetting til ordleting.',
+          'Engelskarkene øver på ord elevene trenger når det er kaldt ute: scarf, mitten, boot, snow, ice og cold. Arket om vinter og nytt år passer fra 2. trinn, klærne fra 3. trinn og været med årstidene fra 4. trinn. Du kan bytte oppgavetype på arket, for eksempel fra oversetting til ordleting.',
         ],
       },
       {
@@ -1408,7 +1435,7 @@ export default {
       },
     ],
     sporsmal: [
-      { q: 'Hvilket trinn passer arkene for?', a: 'Ordleting passer fra 1. trinn, kryssordet fra 2. trinn og engelskarkene fra 3. trinn. Velg trinn i tabellen øverst.' },
+      { q: 'Hvilket trinn passer arkene for?', a: 'Ordleting passer fra 1. trinn, kryssordet fra 2. trinn og det første engelskarket også fra 2. trinn. Velg trinn i tabellen øverst.' },
     ],
   },
 };

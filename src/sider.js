@@ -67,7 +67,7 @@ export const sider = [
 
   // ---------- ENGELSK ----------
   { slug: '/engelske-gloser/', gen: 'gloser', opts: { trinn: 4, tema: 'dyr' }, gruppe: 'gloser', hub: true, navn: 'Engelske gloser' },
-  ...[['dyr', 'Dyr', 2, 'tilengelsk'], ['farger', 'Farger', 1, 'koble'], ['tall', 'Tall', 2, 'tilengelsk'], ['familie', 'Familien', 3, 'koble'], ['mat', 'Mat og drikke', 4, 'tilengelsk'], ['skolen', 'Skolen', 3, 'tilnorsk'], ['kroppen', 'Kroppen', 3, 'koble'], ['klaer', 'Klær', 4, 'tilengelsk'], ['vaer', 'Været', 5, 'tilengelsk'], ['dager', 'Dager og måneder', 3, 'tilengelsk'], ['fritid', 'Fritid og sport', 5, 'koble'], ['jul', 'Jul', 4, 'ordleting']]
+  ...[['dyr', 'Dyr', 2, 'tilengelsk'], ['farger', 'Farger', 1, 'koble'], ['tall', 'Tall', 2, 'tilengelsk'], ['familie', 'Familien', 3, 'koble'], ['mat', 'Mat og drikke', 4, 'tilengelsk'], ['skolen', 'Skolen', 3, 'tilnorsk'], ['kroppen', 'Kroppen', 3, 'koble'], ['klaer', 'Klær', 4, 'tilengelsk'], ['vaer', 'Været', 5, 'tilengelsk'], ['dager', 'Dager og måneder', 3, 'tilengelsk'], ['fritid', 'Fritid og sport', 5, 'koble'], ['jul', 'Jul', 4, 'ordleting'], ['vinter', 'Vinter og nytt år', 4, 'tilengelsk']]
     .map(([t, n, tr, ty]) => ({ slug: `/engelske-gloser/${t}/`, gen: 'gloser', opts: { trinn: tr, tema: t, type: ty }, gruppe: 'gloser', navn: `Engelske gloser: ${n}` })),
   { slug: '/engelsk-ordleting/', gen: 'gloser', opts: { trinn: 5, tema: 'fritid', type: 'ordleting' }, gruppe: 'gloser', navn: 'Engelsk ordleting' },
 ];
@@ -89,5 +89,5 @@ export const trinnsider = [1, 2, 3, 4, 5, 6, 7].map((t) => ({ slug: `/${t}-trinn
 // Sesongsider: samler temaark og lenker hvert ark ferdig innstilt per trinn (ark: landingsside, kolonnenavn, fra–til trinn).
 export const temasider = [
   { slug: '/juleoppgaver/', navn: 'Juleoppgaver', ark: [['/ordleting/jul/', 'Ordleting', [1, 7]], ['/kryssord-for-barn/jul/', 'Kryssord', [2, 7]], ['/engelske-gloser/jul/', 'Engelsk', [2, 7]]] },
-  { slug: '/vinteroppgaver/', navn: 'Vinteroppgaver', ark: [['/ordleting/vinter/', 'Ordleting', [1, 7]], ['/kryssord-for-barn/vinter/', 'Kryssord', [2, 7]], ['/engelske-gloser/klaer/', 'Engelsk: klær', [3, 7]], ['/engelske-gloser/vaer/', 'Engelsk: været', [4, 7]]] },
+  { slug: '/vinteroppgaver/', navn: 'Vinteroppgaver', ark: [['/ordleting/vinter/', 'Ordleting', [1, 7]], ['/kryssord-for-barn/vinter/', 'Kryssord', [2, 7]], ['/engelske-gloser/vinter/', 'Engelsk: vinter', [2, 7]], ['/engelske-gloser/klaer/', 'Engelsk: klær', [3, 7]], ['/engelske-gloser/vaer/', 'Engelsk: været', [4, 7]]] },
 ];
