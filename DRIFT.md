@@ -78,6 +78,22 @@ Kort runde som COO-ens daglige økt kan følge. Maks 1–2 vekstpunkter per dag;
 | Skolestart | uke 33–34 (midten av august 2027) | «første skoleuke»-ark, repetisjonsark per trinn, staveord for høsten, timeplan-mal | 2027-06-20 |
 | Høst / jul 2027 | oktober–desember | høst, halloween (nøytral), jul: adventskalender med ett ark per dag | 2027-10-01 |
 
+## Kamp om synlighet
+Neste mottrekk (øverst = først):
+- [ ] **Gangetabell-plakat:** vis plakaten som bilde og «gratis PDF, A4 og A3, 1–10 og 1–12» øverst, og ta «plakat 1–10» med i tittelen. Det er vårt største søk.
+- [ ] **Kryssord for barn:** samleside med ferdige kryssord per tema og trinn synlig på siden, ikke bare generatoren.
+- [ ] **Og/å:** regelen i én setning øverst («Kan du sette *må* foran? Da er det *å*») og noen oppgaver som kan løses på skjermen.
+
+### 2026-12-14
+Search Console 28 dager (data til 12.12). Google søkt 14.12 uten personlig tilpasning, fra Bergen. Snittplass siste 7 dager 11,5 (9,2 forrige mandag). Helgetallene er lave fordi lærere søker på hverdager.
+| Søk | Visn. / klikk | Plass (SC) | Plass i Google 14.12 | Over oss |
+|---|---|---|---|---|
+| gangetabellen plakat | 44 / 2 | 6,6 | 6 | teachingfuntastic, matematikk.org, malimo, lekoglar, twinkl |
+| og å oppgaver | 10 / 0 | 14,1 | 6 | NDLA, netteleven, Salaby, intertekst, norsksidene |
+| kryssord for barn utskrift | 12 / 0 | 15,4 | 7 | kittysoppgaver, LHL-hefte, kryssordet.no, Pinterest, Salaby, infobilder |
+- **Hva de gjør bedre:** eldre domener, «1–10» og «klasserommet» i tittelen, og oppgaver som kan løses på skjermen (NDLA, netteleven).
+- **Her slår vi dem:** «skriv ut gratis» og «med fasit for 3.–7. trinn» i tittelen. Behold det.
+
 ## Backlogg (vekst, i prioritert rekkefølge)
 1. **Klassesett:** «Skriv ut 25 ulike ark» – én PDF/utskrift med ett unikt ark per elev og samlet fasit. Den sterkeste funksjonen for lærere og grunnlaget for premium (se KOMMERSIALISERING.md). Kan starte gratis med 5 ark.
 2. **Blandet matteark per trinn** («matteark 3. trinn»): én generator som setter sammen 3–4 temaer for trinnet på ett ark. Treffer de største søkene og trinnsidene.
